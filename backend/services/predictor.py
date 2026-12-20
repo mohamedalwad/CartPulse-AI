@@ -8,14 +8,12 @@ from schemas.prediction import ShopperFeatures, PredictionResponse, FactorContri
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL_CANDIDATE_PATHS = [
     os.path.join(BASE_DIR, "models", "online_shoppers_best_model.pkl"),
-    os.path.join(os.getcwd(), "models", "online_shoppers_best_model.pkl"),
-    "/home/eslam/Downloads/pay/models/online_shoppers_best_model.pkl"
+    os.path.join(os.getcwd(), "models", "online_shoppers_best_model.pkl")
 ]
 
 META_CANDIDATE_PATHS = [
     os.path.join(BASE_DIR, "models", "online_shoppers_model_metadata.json"),
-    os.path.join(os.getcwd(), "models", "online_shoppers_model_metadata.json"),
-    "/home/eslam/Downloads/pay/models/online_shoppers_model_metadata.json"
+    os.path.join(os.getcwd(), "models", "online_shoppers_model_metadata.json")
 ]
 
 class ShopperPredictorService:
