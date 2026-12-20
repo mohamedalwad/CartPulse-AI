@@ -49,7 +49,7 @@ export default function Navbar() {
               color: "var(--camel-900)",
               lineHeight: 1.15
             }}>
-              Sahara<span style={{ color: "var(--camel-600)", fontWeight: 500 }}>Shopper</span>
+              Cart<span style={{ color: "var(--camel-600)", fontWeight: 500 }}>Pulse AI</span>
             </div>
             <div style={{
               fontSize: "0.66rem",

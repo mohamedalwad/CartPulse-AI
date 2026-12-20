@@ -17,7 +17,7 @@ const serifFont = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "SaharaShopper • Online Shoppers Purchase Intention AI",
+  title: "CartPulse AI • Online Shoppers Purchase Intention",
   description: "Real-time Machine Learning prediction for e-commerce purchase intention based on the UCI Online Shoppers Purchasing Intention benchmark.",
   keywords: ["e-commerce", "machine learning", "fastapi", "nextjs", "shopper intention", "conversion prediction"],
 };

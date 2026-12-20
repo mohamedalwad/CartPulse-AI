@@ -25,7 +25,7 @@ export default function Footer() {
               color: "#ffffff",
               marginBottom: "12px"
             }}>
-              SaharaShopper <span style={{ color: "var(--camel-400)", fontWeight: 400 }}>AI</span>
+              CartPulse <span style={{ color: "var(--camel-400)", fontWeight: 400 }}>AI</span>
             </div>
             <p style={{
               fontSize: "0.85rem",
@@ -114,7 +114,7 @@ export default function Footer() {
           color: "var(--camel-400)"
         }}>
           <div>
-            &copy; 2026 SaharaShopper Predictive Intelligence. Built for real-time e-commerce conversion optimization.
+            &copy; 2026 CartPulse Predictive Intelligence. Built for real-time e-commerce conversion optimization.
           </div>
           <div>
             Designed in Warm Camel & Saddle Palette

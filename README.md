@@ -102,7 +102,7 @@ Next.js 16.4.0 (App Router) with React 19.3.0 and TypeScript.
 - `lib/scenarios.ts` holds the default session values and the presets, `lib/types.ts` the shared types, and `lib/api.ts` the client call.
 - `app/api/predict/route.ts` is a Next.js route handler that forwards `POST /api/predict` to the FastAPI backend at `NEXT_PUBLIC_API_URL` (default `http://127.0.0.1:8000`), trying `/api/predict` and then `/predict` with an 8 second timeout. If the backend cannot be reached it answers with a rule-based estimate over page values, product pages, exit rate and month, marked with `_fallback_mode: true`, so the UI still renders a result.
 
-The navbar and footer brand the interface as "SaharaShopper".
+The navbar and footer brand the interface as CartPulse AI.
 
 ## Running locally
 
